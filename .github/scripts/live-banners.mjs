@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 export const GAMES = {
   genshin: { biz: 'hk4e', region: 'cn_gf01', types: [301, 400, 302, 500, 200] },
   hsr: { biz: 'hkrpg', region: 'prod_gf_cn', types: [11, 12, 21, 22, 1] },
-  zzz: { biz: 'nap', region: 'prod_gf_cn', types: [2001, 2002, 3001, 3002, 5001, 1001] },
+  zzz: { biz: 'nap', region: 'prod_gf_cn', types: [2001, 2002, 2003, 3001, 3002, 3003, 5001, 1001] },
 };
 const BASE = 'https://operation-webstatic.mihoyo.com/gacha_info';
 const UA = 'gacha-calc-live-banners (GitHub Actions; non-commercial fan tool)';
